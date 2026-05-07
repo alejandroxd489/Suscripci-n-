@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario de Suscripción</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    padding:20px;
+}
+
+.suscripcion{
+    width:380px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(12px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+}
+
+.suscripcion h1{
+    text-align:center;
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+.suscripcion p{
+    text-align:center;
+    margin-bottom:25px;
+    color:#dbeafe;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+input[type="email"]{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    margin-bottom:20px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    font-size:15px;
+}
+
+input[type="email"]::placeholder{
+    color:#cbd5e1;
+}
+
+.terminos{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    color:#e2e8f0;
+}
+
+button{
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#38bdf8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    background:#0ea5e9;
+    box-shadow:0 5px 15px rgba(56,189,248,0.4);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="suscripcion">
+
+    <h1>Suscríbete</h1>
+
+    <p>Recibe noticias, novedades y contenido exclusivo.</p>
+
+    <form>
+
+        <label>Correo electrónico</label>
+
+        <input 
+        type="email"
+        placeholder="ejemplo@gmail.com"
+        required>
+
+        <div class="terminos">
+            <input type="checkbox" required>
+            <span>Acepto términos y condiciones</span>
+        </div>
+
+        <button type="submit">
+            Suscribirme
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
